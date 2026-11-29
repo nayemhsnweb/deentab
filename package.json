@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "description": "DeenTab — Free, privacy-friendly, open-source Islamic New Tab browser extension (Manifest V3).",
-  "author": "Nayem Hossain (jamesfnaim-blip)",
-  "homepage": "https://github.com/jamesfnaim-blip/deentab",
+  "author": "Nayem Hossain (nayemhsnweb)",
+  "homepage": "https://github.com/nayemhsnweb/deentab",
   "repository": {
     "type": "git",
-    "url": "https://github.com/jamesfnaim-blip/deentab.git"
+    "url": "https://github.com/nayemhsnweb/deentab.git"
   },
   "license": "MIT",
   "type": "module",

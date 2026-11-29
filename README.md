@@ -1,6 +1,6 @@
 # DeenTab
 
-[![CI](https://github.com/jamesfnaim-blip/deentab/actions/workflows/ci.yml/badge.svg)](https://github.com/jamesfnaim-blip/deentab/actions/workflows/ci.yml)
+[![CI](https://github.com/nayemhsnweb/deentab/actions/workflows/ci.yml/badge.svg)](https://github.com/nayemhsnweb/deentab/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10B981.svg)](LICENSE)
 [![Manifest V3](https://img.shields.io/badge/Chrome-Manifest%20V3-087F5B.svg)](manifest.json)
 [![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6.svg)](tsconfig.json)
@@ -92,7 +92,7 @@ node tests/e2e/verify-deep-audit.mjs     # Exhaustive browser interaction audit 
 
 ### Option A — Download Pre-Built Release
 
-1. Download the latest `deentab-v*-chrome.zip` from [GitHub Releases](https://github.com/jamesfnaim-blip/deentab/releases) and extract it to a folder.
+1. Download the latest `deentab-v*-chrome.zip` from [GitHub Releases](https://github.com/nayemhsnweb/deentab/releases) and extract it to a folder.
 2. Open Chrome (`chrome://extensions/`) or Edge (`edge://extensions/`) and enable **Developer mode**.
 3. Click **Load unpacked** and select the extracted folder (containing `manifest.json`).
 
@@ -131,4 +131,4 @@ In accordance with Chrome Manifest V3 Content Security Policy (`script-src 'self
 
 Released under the [MIT License](LICENSE).
 
-You are free to use, fork, modify, and redistribute DeenTab for personal or community projects, **provided that you keep the original copyright notice and give clear credit to Nayem Hossain ([jamesfnaim-blip](https://github.com/jamesfnaim-blip)) and DeenTab** in all copies, forks, and derivative works.
+You are free to use, fork, modify, and redistribute DeenTab for personal or community projects, **provided that you keep the original copyright notice and give clear credit to Nayem Hossain ([nayemhsnweb](https://github.com/nayemhsnweb)) and DeenTab** in all copies, forks, and derivative works.
