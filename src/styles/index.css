@@ -1,0 +1,210 @@
+@import "tailwindcss";
+@import "@fontsource/inter/latin-400.css";
+@import "@fontsource/inter/latin-500.css";
+@import "@fontsource/inter/latin-600.css";
+@import "@fontsource/inter/latin-700.css";
+@import "@fontsource/noto-sans-bengali/bengali-400.css";
+@import "@fontsource/noto-sans-bengali/bengali-500.css";
+@import "@fontsource/noto-sans-bengali/bengali-600.css";
+@import "@fontsource/amiri/arabic-400.css";
+@import "@fontsource/amiri/arabic-700.css";
+
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-page: #071713;
+  --bg-secondary: #0b211b;
+  --bg-glow: rgba(16, 185, 129, 0.14);
+  --bg-glow-secondary: rgba(214, 184, 121, 0.06);
+  --surface: rgba(18, 43, 35, 0.72);
+  --surface-elevated: rgba(21, 51, 42, 0.9);
+  --surface-subtle: rgba(255, 255, 255, 0.04);
+  --border-subtle: rgba(220, 242, 231, 0.1);
+  --border-strong: rgba(220, 242, 231, 0.2);
+  --primary: #10b981;
+  --primary-hover: #059669;
+  --primary-soft: rgba(16, 185, 129, 0.14);
+  --primary-border: rgba(16, 185, 129, 0.36);
+  --gold: #d6b879;
+  --gold-soft: rgba(214, 184, 121, 0.14);
+  --text-main: #f4f7f4;
+  --text-muted: #a7b7ae;
+  --error: #f87171;
+  --error-soft: rgba(248, 113, 113, 0.12);
+  --pattern-stroke: rgba(214, 184, 121, 0.055);
+  --shadow-card: 0 18px 45px -22px rgba(0, 0, 0, 0.68);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg-page: #f4f7f4;
+  --bg-secondary: #e8f0eb;
+  --bg-glow: rgba(8, 127, 91, 0.1);
+  --bg-glow-secondary: rgba(154, 116, 43, 0.05);
+  --surface: rgba(255, 255, 255, 0.84);
+  --surface-elevated: rgba(255, 255, 255, 0.96);
+  --surface-subtle: rgba(19, 35, 28, 0.04);
+  --border-subtle: rgba(20, 50, 38, 0.11);
+  --border-strong: rgba(20, 50, 38, 0.22);
+  --primary: #087f5b;
+  --primary-hover: #06684a;
+  --primary-soft: rgba(8, 127, 91, 0.1);
+  --primary-border: rgba(8, 127, 91, 0.32);
+  --gold: #8a651d;
+  --gold-soft: rgba(138, 101, 29, 0.11);
+  --text-main: #13231c;
+  --text-muted: #52635b;
+  --error: #dc2626;
+  --error-soft: rgba(220, 38, 38, 0.09);
+  --pattern-stroke: rgba(8, 127, 91, 0.055);
+  --shadow-card: 0 18px 42px -24px rgba(13, 38, 28, 0.18);
+}
+
+html {
+  font-family:
+    "Inter",
+    "Noto Sans Bengali",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition:
+    background-color 220ms ease,
+    color 220ms ease;
+}
+
+.deentab-backdrop {
+  background-color: var(--bg-page);
+  background-image:
+    radial-gradient(ellipse 80% 52% at 50% -8%, var(--bg-glow), transparent 72%),
+    radial-gradient(ellipse 55% 42% at 88% 100%, var(--bg-glow-secondary), transparent 70%),
+    linear-gradient(180deg, var(--bg-page) 0%, var(--bg-secondary) 100%);
+}
+
+.deentab-geometry-layer {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23D6B879' stroke-opacity='0.06' stroke-width='0.9'%3E%3Crect x='24' y='24' width='48' height='48' rx='4'/%3E%3Crect x='24' y='24' width='48' height='48' rx='4' transform='rotate(45 48 48)'/%3E%3Ccircle cx='48' cy='48' r='12'/%3E%3Cpath d='M48 0v14M48 82v14M0 48h14M82 48h14'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 96px 96px;
+}
+
+:root[data-theme="light"] .deentab-geometry-layer {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23087F5B' stroke-opacity='0.055' stroke-width='0.9'%3E%3Crect x='24' y='24' width='48' height='48' rx='4'/%3E%3Crect x='24' y='24' width='48' height='48' rx='4' transform='rotate(45 48 48)'/%3E%3Ccircle cx='48' cy='48' r='12'/%3E%3Cpath d='M48 0v14M48 82v14M0 48h14M82 48h14'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.glass-card {
+  background: var(--surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.glass-surface-elevated {
+  background: var(--surface-elevated);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-card);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+}
+
+.font-arabic {
+  font-family: "Amiri", "Traditional Arabic", serif;
+  font-feature-settings:
+    "kern" 1,
+    "liga" 1;
+}
+
+.font-bengali {
+  font-family: "Noto Sans Bengali", "Inter", system-ui, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.deentab-search-pill {
+  background: var(--surface-elevated);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.deentab-search-pill:focus-within {
+  border-color: var(--primary);
+  box-shadow:
+    0 0 0 3px var(--primary-soft),
+    var(--shadow-card);
+}
+
+.deentab-search-input:focus,
+.deentab-search-input:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+
+.deentab-search-input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+button:not(:disabled),
+select:not(:disabled),
+a[href] {
+  cursor: pointer;
+}
+
+select option {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+}
+
+@keyframes deentab-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-card-in {
+  animation: deentab-fade-in 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+:root[data-reduced-motion="true"] *,
+:root[data-reduced-motion="true"] *::before,
+:root[data-reduced-motion="true"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
